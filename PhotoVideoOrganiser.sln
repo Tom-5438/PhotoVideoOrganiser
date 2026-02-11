@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhotoVideoOrganiser", "PhotoVideoOrganiser\PhotoVideoOrganiser.csproj", "{99212D72-024E-4F6D-BBE1-68746F1E4A96}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PhotoVideoOrganiser.Tests", "PhotoVideoOrganiser.Tests\PhotoVideoOrganiser.Tests.csproj", "{8546EF02-45DD-40CB-96ED-3C358C85E4F2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{99212D72-024E-4F6D-BBE1-68746F1E4A96}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99212D72-024E-4F6D-BBE1-68746F1E4A96}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99212D72-024E-4F6D-BBE1-68746F1E4A96}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99212D72-024E-4F6D-BBE1-68746F1E4A96}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8546EF02-45DD-40CB-96ED-3C358C85E4F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8546EF02-45DD-40CB-96ED-3C358C85E4F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8546EF02-45DD-40CB-96ED-3C358C85E4F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8546EF02-45DD-40CB-96ED-3C358C85E4F2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {32A5AE12-808A-4072-9291-7BB12301DCE4}
+	EndGlobalSection
+EndGlobal

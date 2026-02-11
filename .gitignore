@@ -1,0 +1,18 @@
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+
+# .NET Core
+artifacts/
+
+# NuGet Packages
+*.nupkg
+
+# Others
+~$*
+*~
+CodeCoverage/
+.vs/
+*.user
